@@ -330,7 +330,8 @@ var WARN_HTML = '<h2>⚠ 使用警語</h2><ul>' +
   '<li>本工具不是會計、稅務或投資建議，算出來的淨利、損益兩平、回本時間都是依你填的數字推估，實際以帳務與會計師意見為準。</li>' +
   '<li>診斷與建議由規則自動產生，只是提醒方向；AI 月報是 AI 產生的文字，可能有錯，請自行判斷。</li>' +
   '<li>範例的店名與數字都是虛構的。連到的其他工具是同一位作者的免費工具。</li>' +
-  '<li>資料只存在這台裝置的瀏覽器，不會上傳；換裝置前請先在 ⚙ 下載備份檔。使用 AI 時，健檢數字會直接傳給你選的 AI 服務。</li></ul>';
+  '<li>資料只存在這台裝置的瀏覽器，不會上傳；換裝置前請先在 ⚙ 下載備份檔。使用 AI 時，健檢數字會直接傳給你選的 AI 服務。</li>' +
+  '<li>本工具為非官方工具，與文中提到的 Microsoft Excel、Google 試算表及各家 AI 服務（Google Gemini、OpenAI、Anthropic Claude、OpenRouter、xAI Grok、DeepSeek 等）無隸屬或合作關係；這些名稱為其所有者的商標。</li></ul>';
 function showWarn(){ openModal(WARN_HTML + '<div class="vstack"><button class="btn" data-act="close">我知道了</button></div>'); }
 function sec(id, title, val, body){ return '<details class="set-sec" data-sec="' + id + '"><summary><span class="sst">' + title + '</span><span class="ssv">' + esc(val) + '</span></summary><div class="set-body">' + body + '</div></details>'; }
 function thHTML(){
