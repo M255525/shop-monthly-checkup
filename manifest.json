@@ -1,0 +1,16 @@
+{
+  "name": "開店後月度健檢",
+  "short_name": "開店後月度健",
+  "description": "開店後每月填營收、客數、成本，自動算客單價、坪效、食材比、人事比、租金比，用紅黃綠燈對照開店前的預估，找出哪裡出問題",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#EEF3EC",
+  "theme_color": "#2F4A33",
+  "lang": "zh-TW",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
